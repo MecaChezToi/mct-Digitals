@@ -8,10 +8,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg: #0A0A0A; --bg-panel: #171512; --bg-panel-2: #1C1916;
-    --line: #2C2822; --line-soft: #201D19;
-    --ink: #EDE6D8; --ink-dim: #9C9285; --ink-faint: #5E574C;
-    --indigo: #4A8482; --gold: #C2571C; --cream: #E3C79A;
+    --bg: #27313A; --bg-panel: #34414B; --bg-panel-2: #3D4B56;
+    --line: #53616B; --line-soft: #46545E;
+    --ink: #f2f4f3; --ink-dim: #C2CBD1; --ink-faint: #9AA7AF;
+    --indigo: #72b8b2; --gold: #f0a35b; --cream: #f4c58e;
     --font-display: 'Space Grotesk', sans-serif;
     --font-body: 'Inter', sans-serif;
     --font-mono: 'JetBrains Mono', monospace;
@@ -20,10 +20,10 @@
   body{ background:var(--bg); color:var(--ink); font-family:var(--font-body); line-height:1.65; }
   a{color:inherit;}
   .wrap{max-width:760px;margin:0 auto;padding:0 24px;}
-  header{ position:sticky; top:0; z-index:10; backdrop-filter:blur(10px); background:rgba(10,10,10,0.85); border-bottom:1px solid var(--line-soft); }
+  header{ position:sticky; top:0; z-index:10; backdrop-filter:blur(10px); background:rgba(214,199,166,0.92); border-bottom:1px solid var(--line-soft); }
   header .wrap{ display:flex; align-items:center; justify-content:space-between; height:68px; }
   .logo{ display:flex; align-items:center; gap:10px; font-family:var(--font-display); font-weight:700; font-size:1rem; text-decoration:none; }
-  .badge{ font-family:var(--font-mono); font-size:0.68rem; background:var(--gold); color:#1a0e04; padding:5px 8px; border-radius:4px; letter-spacing:0.05em; }
+  .badge{ font-family:var(--font-mono); font-size:0.68rem; background:var(--gold); color:#fff; padding:5px 8px; border-radius:4px; letter-spacing:0.05em; }
   .back{ font-family:var(--font-mono); font-size:0.82rem; color:var(--ink-dim); text-decoration:none; }
   .back:hover{ color:var(--ink); }
   main{ padding:64px 0 100px; }
@@ -39,13 +39,54 @@
   a.inline{ color:var(--indigo); text-decoration:underline; }
   footer{ border-top:1px solid var(--line-soft); padding:32px 0; }
   footer p{ color:var(--ink-faint); font-size:0.8rem; font-family:var(--font-mono); margin:0; }
+
+  body{
+    background:radial-gradient(ellipse at 85% 0%,rgba(67,112,119,.15),transparent 34rem),var(--bg);
+    color:var(--ink);-webkit-font-smoothing:antialiased;
+  }
+  header{background:rgba(16,24,32,.9);border-bottom-color:var(--line-soft);}
+  .wrap{max-width:900px;}
+  .badge{background:var(--gold);color:#18232b;border-radius:6px;}
+  .back{transition:color .2s;}
+  .back:hover{color:var(--gold);}
+  main{padding:clamp(48px,8vw,86px) 0 100px;}
+  h1{font-size:clamp(2.2rem,5vw,3.2rem);letter-spacing:-.045em;}
+  .subtitle{color:var(--ink-dim);line-height:1.7;}
+  h2{color:var(--cream);font-size:1.12rem;letter-spacing:-.01em;border-top-color:var(--line-soft);}
+  p,ul{line-height:1.8;}
+  a.inline{color:var(--indigo);}
+  footer{background:#0c141b;border-top-color:var(--line-soft);}
+  footer p{color:var(--ink-faint);}
+  @media(max-width:520px){header .wrap{height:64px;}.back{font-size:.72rem;}main{padding-top:42px;}}
+
+
+  /* Palette ultra-sombre assortie au site principal */
+  :root{
+    /* Palette intermédiaire : sombre, mais avec davantage de relief */
+    --bg:#27313A;
+    --bg-panel:#34414B;
+    --bg-panel-2:#3D4B56;
+    --line:#53616B;
+    --line-soft:#46545E;
+    --ink:#f1f3f4;
+    --ink-dim:#C2CBD1;
+    --ink-faint:#9AA7AF;
+    --indigo:#79c2bb;
+    --gold:#efa05c;
+    --cream:#f2c18c;
+  }
+  body{background:radial-gradient(ellipse at 85% 0%,rgba(55,105,110,.07),transparent 34rem),var(--bg);}
+  header{background:rgba(39,49,58,.94);border-bottom-color:#46545E;}
+  footer{background:#202932;border-top-color:#46545E;}
+  .badge{color:#17100a;}
+
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <a href="mct-digital.html" class="logo"><span class="badge">MCT</span> Digital</a>
-    <a href="mct-digital.html" class="back">← Retour au site</a>
+    <a href="index.html" class="logo"><span class="badge">MCT</span> Digital</a>
+    <a href="index.html" class="back">← Retour au site</a>
   </div>
 </header>
 <main>
@@ -55,14 +96,14 @@
     <p class="subtitle">MCT Digital — Développement de logiciels sur mesure</p>
     
 <h2>Éditeur du site</h2>
-<p>Le présent site est édité par Scheman Stéphane, exerçant sous le nom commercial « MCT Digital » (activité logicielle), TVA BE1039067760.</p>
-<p>Numéro d'entreprise / TVA : BE1039067760 — Contact : <a class="inline" href="mailto:mecacheztoi@icloud.com">mecacheztoi@icloud.com</a></p>
+<p>Le présent site est édité par Scheman Stéphane, exerçant sous le nom commercial « MCT Digital » (activité logicielle), TVA BE 1039.067.760.</p>
+<p>Numéro d'entreprise / TVA : BE 1039.067.760 — Contact : <a class="inline" href="mailto:mecacheztoi@icloud.com">mecacheztoi@icloud.com</a></p>
 
 <h2>Directeur de la publication</h2>
 <p>Le directeur de la publication du site est Monsieur Scheman Stéphane, en sa qualité d'exploitant de MCT Digital.</p>
 
 <h2>Hébergement du site</h2>
-<p>Le site est hébergé par Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, USA.</p>
+<p>Le site est hébergé sur un serveur privé virtuel (VPS) loué auprès de Hetzner Online GmbH, Industriestr. 25, 91710 Gunzenhausen, Allemagne, et administré par l'éditeur.</p>
 
 <h2>Propriété intellectuelle</h2>
 <p>L'ensemble des éléments composant le présent site (textes, graphismes, logo, icônes, structure, code source) est la propriété exclusive de MCT Digital, sauf mentions contraires, et est protégé par les dispositions du Code de droit économique belge relatives à la propriété intellectuelle.</p>
